@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# runtime state (lives only on the deployment host)
+state/
+logs/
+.lock
+.lock.reclaim.*
+
+# deps / build
+node_modules/
+
+# OS noise
+.DS_Store

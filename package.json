@@ -1,0 +1,15 @@
+{
+  "name": "email-triage-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Autonomous email triage agent — Resend in/out, headless Claude decisions, Telegram clarifications",
+  "scripts": {
+    "tick": "bash bin/tick.sh",
+    "dry": "node src/run.js --dry-run",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "resend": "^6.12.3"
+  }
+}
