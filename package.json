@@ -10,6 +10,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "resend": "^6.18.0"
+    "resend": "^6.18.1"
   }
 }
